@@ -122,7 +122,7 @@ export default function TypedBanner({ onStart }) {
             aria-label="Welcome"
           >
             <button type="button" onClick={enter} autoFocus>
-              Enter my portfolio
+              Visit My Portfolio
             </button>
           </div>,
           document.body,
